@@ -1,0 +1,82 @@
+{
+  "updated": "2026-08-18T11:02:00Z",
+  "notes": [
+    {
+      "id": "n_client_01",
+      "page": "index.html",
+      "url": "http://localhost:4000/index.html",
+      "elementId": "index.html::section:nth-of-type(1)>div>h1",
+      "selector": "section:nth-of-type(1)>div>h1",
+      "elementLabel": "Heading 1",
+      "elementText": "We scale regional businesses into market leaders",
+      "note": "The headline works, but 'market leaders' feels generic. Can we try something closer to the phrasing we use in sales calls?",
+      "created": "2026-08-18T09:15:00Z"
+    },
+    {
+      "id": "n_client_02",
+      "page": "index.html",
+      "url": "http://localhost:4000/index.html",
+      "elementId": "index.html::section:nth-of-type(3)>div>div:nth-of-type(1)>h2",
+      "selector": "section:nth-of-type(3)>div>div:nth-of-type(1)>h2",
+      "elementLabel": "Heading 2",
+      "elementText": "Designed for high-growth objectives",
+      "note": "Three profiles is right. Could we swap 'Venture-Backed Startups' for something that reads better to a Romanian audience?",
+      "created": "2026-08-18T09:32:00Z"
+    },
+    {
+      "id": "n_client_03",
+      "page": "index.html",
+      "url": "http://localhost:4000/index.html",
+      "elementId": "index.html::section:nth-of-type(4)>div>div>div:nth-of-type(1)>h2",
+      "selector": "section:nth-of-type(4)>div>div>div:nth-of-type(1)>h2",
+      "elementLabel": "Heading 2",
+      "elementText": "No vanity metrics. Just pure operational capability.",
+      "note": "Love this section. Please make the red slightly deeper here, it looks a bit bright next to the stat cards.",
+      "created": "2026-08-18T09:49:00Z"
+    },
+    {
+      "id": "n_client_04",
+      "page": "services.html",
+      "url": "http://localhost:4000/services.html",
+      "elementId": "services.html::section:nth-of-type(1)>div>h1",
+      "selector": "section:nth-of-type(1)>div>h1",
+      "elementLabel": "Heading 1",
+      "elementText": "Operational power in six key disciplines",
+      "note": "Red heading on white is strong, but check it against the logo red once the real file is in place.",
+      "created": "2026-08-18T10:06:00Z"
+    },
+    {
+      "id": "n_client_05",
+      "page": "services.html",
+      "url": "http://localhost:4000/services.html",
+      "elementId": "services.html::section:nth-of-type(3)>div>div>div:nth-of-type(1)>h2",
+      "selector": "section:nth-of-type(3)>div>div>div:nth-of-type(1)>h2",
+      "elementLabel": "Heading 2",
+      "elementText": "Social Media Management",
+      "note": "The line about memes is funny internally but might be too casual for enterprise clients. Softer wording please.",
+      "created": "2026-08-18T10:23:00Z"
+    },
+    {
+      "id": "n_client_06",
+      "page": "portfolio.html",
+      "url": "http://localhost:4000/portfolio.html",
+      "elementId": "portfolio.html::section:nth-of-type(1)>div>h1",
+      "selector": "section:nth-of-type(1)>div>h1",
+      "elementLabel": "Heading 1",
+      "elementText": "Tested systems.Undeniable results.",
+      "note": "Can the hero be a bit shorter? On a laptop the first row of cards is completely below the fold.",
+      "created": "2026-08-18T10:40:00Z"
+    },
+    {
+      "id": "n_client_07",
+      "page": "about.html",
+      "url": "http://localhost:4000/about.html",
+      "elementId": "about.html::section:nth-of-type(3)>div>div>div:nth-of-type(2)>h2",
+      "selector": "section:nth-of-type(3)>div>div>div:nth-of-type(2)>h2",
+      "elementLabel": "Heading 2",
+      "elementText": "Founded on Calea Victoriei, operating globally",
+      "note": "Please mention the studio here too, not only further down. It is our main differentiator.",
+      "created": "2026-08-18T10:57:00Z"
+    }
+  ]
+}
